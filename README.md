@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/banner-still.svg">
-  <img src="./assets/banner.svg" width="100%" alt="Krishnendu Adak (@QuantumSenpai) · Full-stack, AI and motion design">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/orbit-banner-still.svg">
+  <img src="./assets/orbit-banner.svg" width="100%" alt="Krishnendu Adak (@QuantumSenpai) · Full-stack, AI and motion design">
 </picture>
 
 <p align="center">

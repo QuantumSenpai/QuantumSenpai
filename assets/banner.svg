@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1080 396" width="1080" height="396">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1080 252" width="1080" height="252">
   <title>Krishnendu Adak · QuantumSenpai</title>
   <defs>
-    <radialGradient id="sky" cx="77%" cy="48%" r="60%">
+    <radialGradient id="sky" cx="81%" cy="48%" r="60%">
       <stop stop-color="#35285f"/><stop offset="1" stop-color="#101020"/>
     </radialGradient>
     <linearGradient id="thread" x2="1" y2="1">
@@ -10,11 +10,10 @@
     <ellipse id="loop" cx="94" rx="73" ry="115"/>
     <g id="fan">
       <use xlink:href="#loop"/>
-      <use xlink:href="#loop" transform="rotate(5)"/>
-      <use xlink:href="#loop" transform="rotate(10)"/>
-      <use xlink:href="#loop" transform="rotate(15)"/>
-      <use xlink:href="#loop" transform="rotate(20)"/>
-      <use xlink:href="#loop" transform="rotate(25)"/>
+      <use xlink:href="#loop" transform="rotate(6)"/>
+      <use xlink:href="#loop" transform="rotate(12)"/>
+      <use xlink:href="#loop" transform="rotate(18)"/>
+      <use xlink:href="#loop" transform="rotate(24)"/>
     </g>
     <g id="quarter">
       <use xlink:href="#fan"/>
@@ -22,36 +21,56 @@
       <use xlink:href="#fan" transform="rotate(60)"/>
     </g>
     <path id="star" d="M0-16Q1-1 16 0Q1 1 0 16Q-1 1-16 0Q-1-1 0-16"/>
+    <radialGradient id="planet" cx="32%" cy="25%" r="75%">
+      <stop stop-color="#7966bc"/><stop offset=".65" stop-color="#392e67"/><stop offset="1" stop-color="#191632"/>
+    </radialGradient>
   </defs>
   <style>
     @media (prefers-reduced-motion:no-preference){
       .weave{animation:spin 120s linear infinite}
-      .satellite{animation:spin 34s linear infinite reverse}
+      .satellite,.upright{animation:spin 32s linear infinite}
+      .satellite{animation-direction:reverse}
       .name{animation:enter 700ms cubic-bezier(.23,1,.32,1) backwards}
-      .surname{animation-delay:80ms}
     }
     @keyframes spin{to{transform:rotate(360deg)}}
-    @keyframes enter{from{opacity:.35;transform:translateY(12px)}}
+    @keyframes enter{from{opacity:.55;transform:translateY(6px)}}
   </style>
-  <rect width="1080" height="396" rx="24" fill="url(#sky)"/>
-  <g transform="translate(836 198)" fill="#faf7ff">
-    <g class="weave" fill="none" stroke="url(#thread)" stroke-width="1.1" opacity=".84">
-      <use xlink:href="#quarter"/>
-      <use xlink:href="#quarter" transform="rotate(90)"/>
-      <use xlink:href="#quarter" transform="rotate(180)"/>
-      <use xlink:href="#quarter" transform="rotate(270)"/>
+  <rect width="1080" height="252" rx="22" fill="url(#sky)"/>
+  <g transform="translate(865 126)" fill="#faf7ff">
+    <use xlink:href="#star" transform="translate(-122 -58) scale(.55)"/>
+    <use xlink:href="#star" transform="translate(124 56) scale(.38)"/>
+    <g fill="#c6b4ff">
+      <circle cx="-169" cy="-14" r="2"/><circle cx="104" cy="-88" r="2"/>
+      <circle cx="151" cy="26" r="1.6"/><circle cx="-84" cy="90" r="1.6"/>
     </g>
-    <use xlink:href="#star"/>
-    <circle r="182" fill="none" stroke="#afa1ec" opacity=".3"/>
-    <g class="satellite">
-      <use xlink:href="#star" transform="rotate(54) translate(182) rotate(-54)"/>
-      <circle cx="-182" r="4"/>
+    <g transform="rotate(-19)">
+      <ellipse rx="178" ry="40" fill="none" stroke="#c6afff" stroke-width="1.5" opacity=".65"/>
+      <g transform="scale(1 .22472)">
+        <g class="satellite">
+          <g transform="translate(178)">
+            <g class="upright"><use xlink:href="#star" transform="scale(.78 3.47)"/></g>
+          </g>
+          <g transform="translate(-178)">
+            <g class="upright"><circle transform="scale(1 4.45)" r="3.5"/></g>
+          </g>
+        </g>
+      </g>
     </g>
+    <circle r="96" fill="url(#planet)"/>
+    <g transform="scale(.57)" fill="none" stroke="url(#thread)" stroke-width="1.65" opacity=".85">
+      <g class="weave">
+        <use xlink:href="#quarter"/>
+        <use xlink:href="#quarter" transform="rotate(90)"/>
+        <use xlink:href="#quarter" transform="rotate(180)"/>
+        <use xlink:href="#quarter" transform="rotate(270)"/>
+      </g>
+    </g>
+    <use xlink:href="#star" transform="scale(.65)"/>
+    <path transform="rotate(-19)" d="M-178 0a178 40 0 0 0 356 0" fill="none" stroke="#eee6ff" stroke-width="2"/>
   </g>
   <g font-family="Arial,Helvetica,sans-serif" fill="#faf8ff">
-    <text x="58" y="70" font-family="monospace" font-size="27" letter-spacing="3" fill="#c6b4ff">@QUANTUMSENPAI</text>
-    <text class="name" x="50" y="180" font-size="106" font-weight="700" letter-spacing="-6">Krishnendu</text>
-    <text class="name surname" x="54" y="278" font-size="118" font-family="Georgia,serif" font-style="italic" letter-spacing="-5" fill="#c6afff">Adak</text>
-    <text x="58" y="346" font-size="31" letter-spacing="1">Full-stack  ·  AI  ·  Motion design</text>
+    <text x="48" y="59" font-family="monospace" font-size="24" letter-spacing="3" fill="#c6b4ff">@QUANTUMSENPAI</text>
+    <text class="name" x="43" y="148" font-size="80" font-weight="700" letter-spacing="-4">Krishnendu <tspan font-size="84" font-weight="400" font-family="Georgia,serif" font-style="italic" letter-spacing="-3" fill="#c6afff">Adak</tspan></text>
+    <text x="48" y="206" font-size="29" letter-spacing="1" fill="#dedbec">Full-stack  ·  AI  ·  Motion design</text>
   </g>
 </svg>

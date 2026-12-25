@@ -1,11 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
-<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f8f5ec"/><stop offset="1" stop-color="#e4eadf"/></linearGradient><linearGradient id="hill" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#345b4a"/><stop offset="1" stop-color="#19382f"/></linearGradient><radialGradient id="sun"><stop stop-color="#f9d77c"/><stop offset="1" stop-color="#e9a94f"/></radialGradient></defs>
-<rect width="1200" height="300" rx="18" fill="url(#bg)"/>
-<g stroke="#345b4a" stroke-opacity=".07"><path d="M0 40H1200M0 80H1200M0 120H1200M0 160H1200M0 200H1200M0 240H1200M60 0V300M120 0V300M180 0V300M240 0V300M300 0V300M360 0V300M420 0V300M480 0V300M540 0V300M600 0V300M660 0V300M720 0V300M780 0V300M840 0V300M900 0V300M960 0V300M1020 0V300M1080 0V300M1140 0V300"/></g>
-<circle cx="1010" cy="82" r="43" fill="#f0c66c" opacity=".22"><animate attributeName="r" values="43;50;43" dur="5s" repeatCount="indefinite"/></circle><circle cx="1010" cy="82" r="30" fill="url(#sun)"/>
-<g fill="#fff" opacity=".8"><path d="M860 73c0-10 8-17 18-17 7-17 31-14 35 2 14-2 21 6 21 15z"><animateTransform attributeName="transform" type="translate" values="-15 0;20 0;-15 0" dur="18s" repeatCount="indefinite"/></path></g>
-<path d="M0 220Q160 155 320 211T650 202T930 195T1200 175V300H0Z" fill="#a9bda9" opacity=".8"><animateTransform attributeName="transform" type="translate" values="0 0;-12 0;0 0" dur="9s" repeatCount="indefinite"/></path>
-<path d="M0 250Q180 185 380 235T760 224T1000 215T1200 232V300H0Z" fill="url(#hill)"/>
-<g font-family="Arial,Helvetica,sans-serif" fill="#203c32"><text x="66" y="72" font-size="14" font-weight="700" letter-spacing="4">KRISHNENDU ADAK  /  QUANTUMSENPAI</text><text x="62" y="145" font-size="46" font-weight="700" letter-spacing="-1.5">Build with curiosity.</text><text x="66" y="177" font-size="17" letter-spacing="2">SOFTWARE  ·  AI  ·  CLOUD</text><text x="66" y="205" font-size="12" letter-spacing="2" opacity=".75">BUILDING USEFUL THINGS, ONE COMMIT AT A TIME.</text></g>
-<g fill="#f8e7b7"><circle cx="1082" cy="120" r="2"><animate attributeName="opacity" values=".2;1;.2" dur="2.7s" repeatCount="indefinite"/></circle><circle cx="1122" cy="65" r="2"><animate attributeName="opacity" values="1;.2;1" dur="3.3s" repeatCount="indefinite"/></circle><circle cx="940" cy="145" r="1.5"><animate attributeName="opacity" values=".1;.9;.1" dur="2s" repeatCount="indefinite"/></circle></g>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1080 396" width="1080" height="396">
+  <title>Krishnendu Adak · QuantumSenpai</title>
+  <defs>
+    <radialGradient id="sky" cx="77%" cy="48%" r="60%">
+      <stop stop-color="#35285f"/><stop offset="1" stop-color="#101020"/>
+    </radialGradient>
+    <linearGradient id="thread" x2="1" y2="1">
+      <stop stop-color="#e8e1ff"/><stop offset=".5" stop-color="#ae8aff"/><stop offset="1" stop-color="#7083ed"/>
+    </linearGradient>
+    <ellipse id="loop" cx="94" rx="73" ry="115"/>
+    <g id="fan">
+      <use xlink:href="#loop"/>
+      <use xlink:href="#loop" transform="rotate(5)"/>
+      <use xlink:href="#loop" transform="rotate(10)"/>
+      <use xlink:href="#loop" transform="rotate(15)"/>
+      <use xlink:href="#loop" transform="rotate(20)"/>
+      <use xlink:href="#loop" transform="rotate(25)"/>
+    </g>
+    <g id="quarter">
+      <use xlink:href="#fan"/>
+      <use xlink:href="#fan" transform="rotate(30)"/>
+      <use xlink:href="#fan" transform="rotate(60)"/>
+    </g>
+    <path id="star" d="M0-16Q1-1 16 0Q1 1 0 16Q-1 1-16 0Q-1-1 0-16"/>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion:no-preference){
+      .weave{animation:spin 120s linear infinite}
+      .satellite{animation:spin 34s linear infinite reverse}
+      .name{animation:enter 700ms cubic-bezier(.23,1,.32,1) backwards}
+      .surname{animation-delay:80ms}
+    }
+    @keyframes spin{to{transform:rotate(360deg)}}
+    @keyframes enter{from{opacity:.35;transform:translateY(12px)}}
+  </style>
+  <rect width="1080" height="396" rx="24" fill="url(#sky)"/>
+  <g transform="translate(836 198)" fill="#faf7ff">
+    <g class="weave" fill="none" stroke="url(#thread)" stroke-width="1.1" opacity=".84">
+      <use xlink:href="#quarter"/>
+      <use xlink:href="#quarter" transform="rotate(90)"/>
+      <use xlink:href="#quarter" transform="rotate(180)"/>
+      <use xlink:href="#quarter" transform="rotate(270)"/>
+    </g>
+    <use xlink:href="#star"/>
+    <circle r="182" fill="none" stroke="#afa1ec" opacity=".3"/>
+    <g class="satellite">
+      <use xlink:href="#star" transform="rotate(54) translate(182) rotate(-54)"/>
+      <circle cx="-182" r="4"/>
+    </g>
+  </g>
+  <g font-family="Arial,Helvetica,sans-serif" fill="#faf8ff">
+    <text x="58" y="70" font-family="monospace" font-size="27" letter-spacing="3" fill="#c6b4ff">@QUANTUMSENPAI</text>
+    <text class="name" x="50" y="180" font-size="106" font-weight="700" letter-spacing="-6">Krishnendu</text>
+    <text class="name surname" x="54" y="278" font-size="118" font-family="Georgia,serif" font-style="italic" letter-spacing="-5" fill="#c6afff">Adak</text>
+    <text x="58" y="346" font-size="31" letter-spacing="1">Full-stack  ·  AI  ·  Motion design</text>
+  </g>
 </svg>

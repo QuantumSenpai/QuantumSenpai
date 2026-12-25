@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 144" width="1080" height="144">
+  <title>Unless you win or you learn</title>
+  <style>
+    @media (prefers-reduced-motion:no-preference){path{animation:glow 4s cubic-bezier(.77,0,.175,1) infinite}}
+    @keyframes glow{50%{opacity:.45}}
+  </style>
+  <rect width="1080" height="144" rx="20" fill="#101020"/>
+  <path fill="#c6afff" d="M116 52q1 19 20 20-19 1-20 20-1-19-20-20 19-1 20-20m848 0q1 19 20 20-19 1-20 20-1-19-20-20 19-1 20-20"/>
+  <text x="540" y="90" text-anchor="middle" font-family="Georgia,serif" font-size="54" fill="#faf8ff">Unless you <tspan fill="#c6afff" font-style="italic">win</tspan> or you <tspan fill="#c6afff" font-style="italic">learn</tspan></text>
+</svg>

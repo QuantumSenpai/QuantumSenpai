@@ -1,175 +1,49 @@
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/QuantumSenpai/QuantumSenpai/main/assets/banner.svg?v=4" alt="QuantumSenpai animated landscape banner" width="100%"/>
-
-<h2>Krishnendu Adak <sup>(Kisu)</sup></h2>
-
-<p><strong>B.Tech CSE · Adamas University · India</strong></p>
-
-<p>Building useful software, exploring AI, and turning ideas into working products.</p>
-
-<p>
-  <a href="https://portfolio-kisu.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-203c32?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://github.com/QuantumSenpai?tab=repositories"><img src="https://img.shields.io/badge/Projects-Explore-345b4a?style=for-the-badge&logo=github&logoColor=white" alt="Projects"/></a>
-  <a href="https://github.com/QuantumSenpai"><img src="https://img.shields.io/badge/GitHub-QuantumSenpai-192d26?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile"/></a>
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/Full--Stack-Development-345b4a?style=flat-square" alt="Full-stack development"/>
-  <img src="https://img.shields.io/badge/AI%20%2F%20ML-Exploring-c084fc?style=flat-square" alt="AI and machine learning"/>
-  <img src="https://img.shields.io/badge/Cloud%20%26%20Systems-Building-597a68?style=flat-square" alt="Cloud and systems"/>
-</p>
-
-</div>
-
----
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### ⚡ What I build
-
-- Full-stack apps and useful developer tools
-- AI/ML experiments and automation
-- Cloud systems and practical prototypes
-
-</td>
-<td width="50%" valign="top">
-
-### 🧭 Beyond the code
-
-- 🎓 B.Tech CSE at Adamas University
-- 🎬 Video editing and motion design
-- 🌱 Learning by building, breaking, and improving
-
-</td>
-</tr>
-</table>
-
-## About Me
-
-I'm **Krishnendu Adak**, a CSE student at **Adamas University, Barasat**. I enjoy building practical projects, exploring new technologies, and turning ideas into useful products. Outside code, I'm into video editing, visual design, anime, and motion edits.
-
-> “A man without studies is an incomplete being.”
->
-> — Simón Bolívar
-
-## Tech Stack
-
-**Languages**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,ts&theme=dark" alt="C, C++, Java, Python, JavaScript and TypeScript"/>
-</p>
-
-**Web Development**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,nodejs,tailwind&theme=dark" alt="HTML, CSS, React, Next.js, Node.js and Tailwind CSS"/>
-</p>
-
-**Databases & Backend Services**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite,firebase,supabase&theme=dark" alt="MySQL, PostgreSQL, MongoDB, SQLite, Firebase and Supabase"/>
-</p>
-
-**Python, Data Science & Computer Vision**
-
-<p>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"/>
-  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=plotly&logoColor=white" alt="Matplotlib"/>
-  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square" alt="Seaborn"/>
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV"/>
-  <img src="https://img.shields.io/badge/TextBlob-2E6E65?style=flat-square" alt="TextBlob"/>
-  <img src="https://img.shields.io/badge/Uvicorn-4051B5?style=flat-square&logo=gunicorn&logoColor=white" alt="Uvicorn ASGI server"/>
-</p>
-
-**Developer Tools & Platforms**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,postman,vercel&theme=dark" alt="Git, GitHub, Docker, Linux, VS Code, Postman and Vercel"/>
-</p>
-<p>
-  <img src="https://img.shields.io/badge/XAMPP-FB7A24?style=flat-square&logo=xampp&logoColor=white" alt="XAMPP"/>
-  <img src="https://img.shields.io/badge/DataGrip-22D1A0?style=flat-square&logo=datagrip&logoColor=111111" alt="DataGrip"/>
-  <img src="https://img.shields.io/badge/Kali%20Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white" alt="Kali Linux"/>
-</p>
-
-**Creative Suite**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=ae,pr,ps,figma&theme=dark" alt="After Effects, Premiere Pro, Photoshop and Figma"/>
-</p>
-
-**Currently Exploring**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow&theme=dark" alt="PyTorch and TensorFlow"/>
-  <img src="https://img.shields.io/badge/LLM%20Tooling-0b0d14?style=flat&logo=openai&logoColor=c084fc" alt="LLM tooling"/>
-  <img src="https://img.shields.io/badge/Cloud%20Systems-0b0d14?style=flat&logo=icloud&logoColor=c084fc" alt="Cloud systems"/>
-</p>
-
-## Featured Projects
-
-**[Usage Meter for Claude](https://github.com/QuantumSenpai/usage-meter-for-claude)**  
-Track Claude usage and make model switching easier.
-
-**[FraudLens](https://github.com/QuantumSenpai/fraudlens)**  
-A machine-learning fraud detection project with a clean interface.
-
-**[TrioCore](https://triocore.vercel.app/)**  
-Helping local businesses build a useful digital presence.
-
-[Explore all repositories →](https://github.com/QuantumSenpai?tab=repositories)
-
-## GitHub Stats
-
-<table>
-<tr>
-<td width="50%" align="center" valign="top">
-<img src="https://github-readme-stats.vercel.app/api?username=QuantumSenpai&show_icons=true&hide_border=true&bg_color=0b0d14&title_color=c084fc&icon_color=a855f7&text_color=dbe4ff&rank_icon=github" alt="GitHub profile statistics" width="100%"/>
-</td>
-<td width="50%" align="center" valign="top">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=QuantumSenpai&layout=compact&hide_border=true&bg_color=0b0d14&title_color=c084fc&text_color=dbe4ff&langs_count=6" alt="Most used languages" width="100%"/>
-</td>
-</tr>
-<tr>
-<td colspan="2" align="center">
-<img src="https://streak-stats.demolab.com?user=QuantumSenpai&hide_border=true&background=0b0d14&ring=a855f7&fire=c084fc&currStreakLabel=c084fc&sideLabels=dbe4ff&currStreakNum=ffffff&sideNums=dbe4ff&dates=8b93a7" alt="GitHub contribution streak" width="75%"/>
-</td>
-</tr>
-</table>
-
-## Contribution Graph
-
-<div align="center">
-
-<img src="https://ghchart.rshah.org/a855f7/QuantumSenpai?cache=1792996046342" alt="GitHub contribution calendar" width="100%"/>
-
-</div>
-
-## Contribution Snake
-
-<div align="center">
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/QuantumSenpai/QuantumSenpai/output/github-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/QuantumSenpai/QuantumSenpai/output/github-snake.svg"/>
-  <img src="https://raw.githubusercontent.com/QuantumSenpai/QuantumSenpai/output/github-snake.svg" alt="Animated contribution snake" width="100%"/>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/banner-still.svg">
+  <img src="./assets/banner.svg" width="100%" alt="Krishnendu Adak (@QuantumSenpai) · Full-stack, AI and motion design">
 </picture>
 
-</div>
+<p align="center">
+  <a href="https://portfolio-kisu.vercel.app/"><strong>Portfolio</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/QuantumSenpai?tab=repositories"><strong>Repositories</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/QuantumSenpai?tab=overview"><strong>Activity</strong></a>
+</p>
 
----
+## <img src="./assets/lucide/orbit.svg" width="26" align="absmiddle" alt=""> About me
 
-<div align="center">
+I’m **Kisu**, a B.Tech computer science student at **Adamas University** in Barasat, India. I build full-stack apps and developer tools, automate repetitive tasks, and experiment with machine learning.
 
-**Build · Learn · Improve · Repeat**
+Outside of code, I’m into anime, video editing and motion design.
 
-<sub>Minimal by design. Always a work in progress.</sub>
+## <img src="./assets/lucide/layers.svg" width="26" align="absmiddle" alt=""> Tech stack
 
-</div>
+<p align="center">
+  <img src="./assets/stack/languages.svg" width="368" alt="Languages — C, C++, Java, Python, JavaScript, TypeScript, Rust, Go">
+  <img src="./assets/stack/web.svg" width="368" alt="Web — HTML, CSS, React, Next.js, Node.js, Tailwind">
+  <img src="./assets/stack/databases.svg" width="368" alt="Databases — PostgreSQL, MySQL, SQLite, MongoDB, Supabase, Firebase">
+  <img src="./assets/stack/development.svg" width="368" alt="Development — Git, GitHub, Docker, Linux, VS Code, Postman">
+  <img src="./assets/stack/data.svg" width="368" alt="Data science — NumPy, pandas, scikit-learn, OpenCV">
+  <img src="./assets/stack/design.svg" width="368" alt="Design &amp; motion — Figma, Photoshop, Premiere Pro, After Effects">
+</p>
+
+<details>
+<summary>More tools I use</summary>
+
+- **Backend & platforms** · Uvicorn, Vercel, XAMPP, DataGrip, Kali Linux
+- **Data & visualization** · Matplotlib, Seaborn, TextBlob
+
+</details>
+
+**Currently exploring** &nbsp; PyTorch, TensorFlow, LLM tooling and cloud systems.
+
+## <img src="./assets/lucide/activity.svg" width="26" align="absmiddle" alt=""> GitHub activity
+
+<img src="https://streak-stats.demolab.com?user=QuantumSenpai&amp;hide_border=true&amp;background=101020&amp;ring=C6AFFF&amp;fire=C6AFFF&amp;currStreakLabel=C6AFFF&amp;sideLabels=EAE4FF&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;dates=C2BDD6&amp;disable_animations=true" width="100%" alt="Total GitHub contributions, current streak and longest streak">
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://ghchart.rshah.org/9272e8/QuantumSenpai">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/QuantumSenpai/QuantumSenpai/output/github-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/QuantumSenpai/QuantumSenpai/output/github-snake.svg" width="100%" alt="GitHub contribution calendar">
+</picture>
+
+<img src="./assets/motto.svg" width="100%" alt="Unless you win or you learn">
